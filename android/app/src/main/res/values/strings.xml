@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">classify</string>
+    <string name="title_activity_main">classify</string>
+    <string name="package_name">com.swiftlylabs.classify</string>
+    <string name="custom_url_scheme">com.swiftlylabs.classify</string>
+</resources>
